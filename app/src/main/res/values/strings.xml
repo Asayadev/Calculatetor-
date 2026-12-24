@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="history_title">History</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your recent results will appear here for quick reuse.</string>
+    <string name="history_clear">Clear all</string>
+    <string name="history_close">Close history</string>
+    <string name="action_history">Calculation history</string>
+    <string name="action_toggle_theme">Toggle theme</string>
+    <string name="action_copy_result">Copy result</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="error_divide_by_zero">Cannot divide by 0</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="key_clear">Clear all</string>
+    <string name="key_backspace">Backspace</string>
+    <string name="key_percent">Percent</string>
+    <string name="key_divide">Divide</string>
+    <string name="key_multiply">Multiply</string>
+    <string name="key_subtract">Subtract</string>
+    <string name="key_add">Add</string>
+    <string name="key_equals">Equals</string>
+    <string name="key_negate">Toggle sign</string>
+    <string name="key_decimal">Decimal point</string>
+    <string name="label_result_preview">Result preview</string>
+    <string name="label_expression">Current expression</string>
+    <string name="label_tap_to_reuse">Tap any item to reuse</string>
+</resources>
